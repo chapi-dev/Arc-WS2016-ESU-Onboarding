@@ -1,0 +1,24 @@
+time="2026-12-14T01:29:07Z" level=info msg="Connecting machine to Azure... This might take a few minutes."
+time="2026-12-14T01:29:07Z" level=info msg="Cloud: AzureCloud"
+time="2026-12-14T01:29:07Z" level=info msg="Selected identity key store: Filesystem (selection mode: Explicit)."
+time="2026-12-14T01:29:07Z" level=info msg="Testing connectivity to endpoints that are needed to connect to Azure... This might take a few minutes."
+To sign in, use a web browser to open the page https://login.microsoft.com/device and enter the code E6WRAFBTS to authenticate.
+
+  20% [[32m=[0m[32m=[0m[32m>[0m            ]
+  [0m
+
+  30% [[32m=[0m[32m=[0m[32m=[0m[32m>[0m           ]
+  [0mtime="2026-12-14T01:30:50Z" level=info msg="Creating resource in Azure..." Correlation ID=<CORRELATION_ID> Kind="<nil>" Resource ID=/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-arc-ws2016-lab/providers/Microsoft.HybridCompute/machines/ws2016-sql01 Tags="map[AREA:0x122ee6b30b60 CountryOrRegion:0x122ee6b30b50 Environment:0x122ee6b30b70 application:0x122ee6b30b80]"
+
+
+  60% [[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m>[0m      ]
+  [0mtime="2026-12-14T01:31:25Z" level=info msg="Retrieving certificate..."
+
+
+  80% [[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m>[0m   ]
+  [0m
+
+ 100% [[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m[32m=[0m]
+  [0mtime="2026-12-14T01:31:29Z" level=info msg="Connected machine to Azure"
+time="2026-12-14T01:31:29Z" level=info msg="Machine overview page: https://portal.azure.com/#@<TENANT_ID>/resource/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-arc-ws2016-lab/providers/Microsoft.HybridCompute/machines/ws2016-sql01/overview"
+

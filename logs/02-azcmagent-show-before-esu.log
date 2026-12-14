@@ -1,0 +1,46 @@
+Cloud                                   : AzureCloud
+Location                                : westeurope
+Resource Name                           : ws2016-sql01
+Resource Group Name                     : rg-arc-ws2016-lab
+Resource Namespace                      : Microsoft.HybridCompute
+Resource Id                             : /subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-arc-ws2016-lab/providers/Microsoft.HybridCompute/machines/ws2016-sql01
+Subscription ID                         : <SUBSCRIPTION_ID>
+Tenant ID                               : <TENANT_ID>
+Identity
+  Type                                  : SystemAssigned
+  PrincipalId                           : <PRINCIPAL_ID>
+VM ID                                   : 76b93649-e318-4fce-8381-f78a900fc51e
+Correlation ID                          : <CORRELATION_ID>
+VM UUID                                 : F38CA8BC-AF36-4F33-AC83-10635246FBCC
+Identity Key Store                      : Filesystem
+Agent Version                           : 1.71.03627.3635
+Agent Logfile                           : C:\ProgramData\AzureConnectedMachineAgent\Log\himds.log
+Agent Status                            : Connected
+Agent Last Heartbeat                    : 2026-12-14T01:31:27Z
+Agent Error Code                        : 
+Agent Error Details                     : 
+Agent Error Timestamp                   : 
+Using HTTPS Proxy                       : 
+Proxy Bypass List                       : 
+Upstream Proxy                          : 
+Gateway URL                             : 
+Cloud Provider                          : N/A
+Cloud Metadata
+Manufacturer                            : Microsoft Corporation
+Model                                   : Virtual Machine
+MSSQL Server Detected                   : true
+MySQL Server Detected                   : false
+PGSQL Server Detected                   : false
+Dependent Service Status
+  Agent Service (himds)                 : running
+  Azure Arc Proxy (arcproxy)            : running
+  Extension Service (extensionservice)  : running
+  GC Service (gcarcservice)             : running
+  SMS Agent Host (CcmExec)              : unknown
+Portal Page                             : https://portal.azure.com/#@<TENANT_ID>/resource/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-arc-ws2016-lab/providers/Microsoft.HybridCompute/machines/ws2016-sql01/overview
+Disabled Features                       : 
+Agent Auto Upgrade Task Status          : enabled, id: {15B6D065-2DC6-4E3C-9A8D-2866F757C6C1}
+Extended Security Updates
+  Status                                : Inactive
+  Expiration Date                       : 
+
