@@ -42,16 +42,21 @@ Manager).
 
 ---
 
-## ✅ Requisitos
+## ✅ Requisitos (resumen)
 
 | Requisito | Detalle |
 |---|---|
 | Licenciamiento | Software Assurance (EA, EAS, SCE, Open Value…), licencias por suscripción o SPLA |
+| Proveedores de recursos | `Microsoft.HybridCompute`, `Microsoft.GuestConfiguration`, `Microsoft.HybridConnectivity`, `Microsoft.AzureArcData` (SQL), `Microsoft.Compute` |
+| Rol para conectar servidores | **Azure Connected Machine Onboarding** en el grupo de recursos (+ Reader para usar el asistente del portal) |
+| Rol para crear y vincular licencias ESU | **Azure Connected Machine Resource Administrator** |
+| Conectar SQL Server | Onboarding + permisos de `Microsoft.AzureArcData` y extensiones → **Contributor** en el RG (o rol personalizado) |
 | Agente Azure Connected Machine | **Versión 1.62 o superior** (el lab usó la 1.71) |
-| Edición | Windows Server 2016 Standard o Datacenter |
-| Conectividad | HTTPS 443 de salida a los endpoints de Azure Arc (directo, proxy o Arc gateway) |
-| Permisos en Azure | `Azure Connected Machine Onboarding` para conectar; `Contributor` o `Azure Connected Machine Resource Administrator` para gestionar licencias |
-| Permisos en el servidor | Administrador local |
+| Servidor | WS2016 x64, administrador local, PowerShell no `AllSigned`, .NET 4.7.2+ si hay SQL |
+| Red | HTTPS 443 de salida a los endpoints de Azure Arc (+ `www.microsoft.com/pkiops/certs` por HTTP 80 para ESU) |
+| SQL Server | SQL 2014+ 64 bits, `NT AUTHORITY\SYSTEM` con `CONNECT SQL`, cuenta de servicio en sysadmin |
+
+👉 **Detalle completo** (roles con sus permisos reales, URLs, service tags, requisitos de SQL y checklist): [docs/00-requisitos-y-permisos.md](docs/00-requisitos-y-permisos.md).
 
 ---
 
@@ -59,6 +64,7 @@ Manager).
 
 | Documento | Contenido |
 |---|---|
+| [docs/00-requisitos-y-permisos.md](docs/00-requisitos-y-permisos.md) | **Requisitos y permisos**: roles RBAC, proveedores de recursos, servidor, red y SQL Server |
 | [docs/01-onboarding-azure-arc.md](docs/01-onboarding-azure-arc.md) | Onboarding oficial desde el portal: asistente, script y autenticación |
 | [docs/02-esu-licencia-y-vinculacion.md](docs/02-esu-licencia-y-vinculacion.md) | Crear la licencia ESU de WS2016, activarla, vincularla y verificarla |
 | [docs/03-sql-server-azure-arc.md](docs/03-sql-server-azure-arc.md) | Qué pasa con SQL Server 2016 al conectar el servidor a Arc |
