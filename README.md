@@ -10,11 +10,7 @@
 
 ---
 
-## 🧭 Respuesta corta
-
-**¿Lo podemos hacer nosotros directamente desplegando el agente, o necesitáis algo por nuestra parte?**
-
-Lo podéis hacer vosotros. Es el mismo modelo que con Windows Server 2012:
+## 🧭 Pasos
 
 1. **Conectar el servidor a Azure Arc** con el script que genera el portal → [docs/01](docs/01-onboarding-azure-arc.md).
 2. **Crear una licencia ESU** de Windows Server 2016 en Azure Arc → [docs/02](docs/02-esu-licencia-y-vinculacion.md#1-crear-la-licencia-esu).
