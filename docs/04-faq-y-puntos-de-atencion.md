@@ -14,9 +14,6 @@
 
 ## Preguntas frecuentes
 
-**¿Necesitamos algo de Microsoft para empezar?**
-No. Con una suscripción de Azure, permisos sobre el grupo de recursos y
-Software Assurance (o SPLA o licencias por suscripción), lo hacéis vosotros.
 
 **¿Hay que instalar claves (MAK) en los servidores?**
 No. Con Arc la entrega de ESU es *keyless*: la habilita el agente.
@@ -33,10 +30,6 @@ por cores de las licencias **activadas**, estén vinculadas o no a servidores.
 Si se activa una licencia o se amplían cores **después del 12/01/2027**, hay
 **back-billing** desde esa fecha.
 
-**¿Y los servidores que vamos a migrar a Azure en las próximas semanas?**
-Si acaban como **VMs de Azure**, reciben las ESU **gratis y automáticamente**,
-sin Arc ni licencia. Arc + licencia solo hace falta para los servidores que
-sigan on-premises o en otro proveedor a partir del 12/01/2027.
 
 **¿Servidores de disaster recovery o de dev/test?**
 En Windows Server 2016 **no** hay beneficio gratuito ni para DR ni para
